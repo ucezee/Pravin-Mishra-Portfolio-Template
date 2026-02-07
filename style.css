@@ -1143,3 +1143,56 @@ section {
     text-align: center;
   }
 }
+
+/* personal Update*/
+
+/* footer list element clean up*/
+.footer ul li {
+  margin-bottom: 14px;
+}
+
+.footer ul a {
+  font-size: 14.5px;
+  color: #b0b0b0;
+}
+
+.footer ul a:hover {
+  color: #facc15;
+}
+
+/* footer socials*/
+.footer-socials a {
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+}
+
+/* footer mobile responsivenes*/
+
+.footer-grid {
+  gap: 64px;
+}
+
+@media (max-width: 900px) {
+  .footer-grid > div {
+    padding-bottom: 24px;
+    border-bottom: 1px solid #1a1a1a;
+  }
+
+  .footer-grid > div:last-child {
+    border-bottom: none;
+    padding-bottom: 0;
+  }
+}
+
+/* makes footer less dense and readable */
+.footer-bottom {
+  font-size: 13.5px;
+  line-height: 1.6;
+  padding-top: 30px;
+}
+
+.footer-bottom p {
+  max-width: 900px;
+  margin: auto;
+}

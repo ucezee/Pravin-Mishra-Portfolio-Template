@@ -39,4 +39,8 @@ Add this line (example):
 <p><strong>Deployed by:</strong> DMI Cohort 2 | Rahul Sharma | Group 4 | Week 1 | 16-01-2026</p>
 ```
 
+## span that makes deploy date dynamic. Added Java Script to make this work
+```html
+<span id="deployDate"></span>
+```
 ✅ This proof must be visible in your browser screenshot submission.
